@@ -1,0 +1,11 @@
+<html>
+<head>Aimee</head>
+<body>
+    <Form action="submit"method="post">
+        <label>Username</label>
+        <input type="username"name="name"placeholder="Enter your username"><br>
+        <label>Password</label>
+        <input type="password" password="password"placeholder="Enter your password"><br>
+        <input type="submit"method="submit">
+    </Form>
+</body>
